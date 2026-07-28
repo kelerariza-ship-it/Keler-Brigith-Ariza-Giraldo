@@ -1,0 +1,6 @@
+{
+  "name": "Vasanico S.A.S. - Plataforma de Capacitación y SGA Química",
+  "description": "Plataforma de capacitación adaptativa para Jefes de Producción, Ingenieros Químicos e Industriales de Vasanico S.A.S. con cumplimiento del Sistema Globalmente Armonizado (SGA / GHS - Decreto 1496 / Res. 773).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
